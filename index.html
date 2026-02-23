@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>후츠릿의 웹페이지</title>
+  </head>
+  <body>
+    <!-- 폼 태그 -->
+    <form>
+      <!-- 입력 요소 -->
+      <div>
+        <label for="user-id">ID:</label>
+        <input
+          type="text"
+          id="user-id"
+          name="user-id"
+          placeholder="ID를 입력해주세요"
+          required
+        />
+      </div>
+      <div>
+        PassWord:
+        <input
+          type="password"
+          name="user-password"
+          placeholder="패스워드를 입력해주세요"
+          required
+        />
+      </div>
+      <!-- 체크박스 -->
+      <h6>좋아하는 음식을 골라보세요</h6>
+      <div>
+        <!-- 미션: lable로 묶어서 텍스트 클릭시에도 체크되게끔 수정 -->
+        <input type="checkbox" name="food" value="pizza" />피자
+        <input type="checkbox" name="food" value="beaf" />고기
+        <input type="checkbox" name="food" value="gamja manju" checked />감자
+        만주
+      </div>
+      <h6>성별을 선택하세요</h6>
+      <div>
+        <input type="radio" id="male" name="gender" value="male" checked />
+        <label for="male">남자</label>
+
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">여자</label>
+      </div>
+      <!-- 제출 버튼 -->
+      <!-- <input type="submit" value="로그인" /> -->
+      <button type="submit">로그인</button>
+    </form>
+    <div>
+      <p>안녕하세요</p>
+      <img
+        src="https://d2k5miyk6y5zf0.cloudfront.net/article/MYH/20230612/MYH20230613000800641.jpg"
+        alt="BTS이미지"
+        width="400"
+      />
+      <!-- 하이퍼링크 태그 -->
+      <br />
+      <a href="https://www.naver.com" target="_blank">네이버로 이동</a>
+      <!-- 미션: 구글로 이동 -->
+      <a href="https://www.google.com" target="_blank">구글로 이동</a>
+    </div>
+
+    <!-- 텍스트 태그 -->
+    <div>
+      <h1>제목입니다</h1>
+      <h2>제목입니다</h2>
+      <h3>제목입니다</h3>
+      <h4>제목입니다</h4>
+      <h5>제목입니다</h5>
+      <h6>제목입니다</h6>
+    </div>
+
+    <!-- 수평선 -->
+    <hr />
+    <p>
+      Lorem ipsum <span>dolor</span> sit amet consectetur adipisicing elit.
+      Iusto, dolorem debitis at consectetur officiis doloribus tempore corporis
+      aspernatur, provident voluptates omnis repellat rerum in nulla atque
+      obcaecati amet, est reiciendis adipisci quo eligendi cupiditate. Vel
+      optio, error repellendus quis ipsum ea voluptatum hic assumenda
+      praesentium, nobis velit nam voluptates eaque pariatur maiores esse vitae
+      sint accusamus ducimus aut harum cumque inventore sunt? Omnis consequatur
+      illo harum. Animi iure harum nisi sint, amet nesciunt. Dignissimos saepe
+      laboriosam tenetur asperiores enim facere excepturi porro ex, doloremque
+      in magni maxime voluptate rem voluptates sunt iusto quibusdam, sapiente
+      eligendi non nostrum? Ducimus, culpa ab?
+    </p>
+
+    <!-- 리스트 태그 -->
+    <h2>리스트 태그</h2>
+    <!-- 순서가 없는 리스트 -->
+    <ul>
+      <li>html</li>
+      <li>css</li>
+      <li>javascript</li>
+    </ul>
+    <!-- 순서가 있는 리스트 -->
+    <ol>
+      <li>list1</li>
+      <li>list2</li>
+      <li>list3</li>
+    </ol>
+  </body>
+</html>
