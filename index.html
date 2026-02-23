@@ -4,13 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>후츠릿의 웹페이지</title>
+
+    <!-- 내부 스타일시트 -->
+    <style>
+      form {
+        background-color: pink;
+      }
+    </style>
+
+    <!-- 외부 스타일시트 -->
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <!-- 폼 태그 -->
     <form>
       <!-- 입력 요소 -->
       <div>
-        <label for="user-id">ID:</label>
+        <label for="user-id" class="first-label">ID:</label>
         <input
           type="text"
           id="user-id"
@@ -20,7 +30,7 @@
         />
       </div>
       <div>
-        PassWord:
+        <label for="" class="first-label">PassWord:</label>
         <input
           type="password"
           name="user-password"
@@ -47,7 +57,7 @@
       </div>
       <!-- 제출 버튼 -->
       <!-- <input type="submit" value="로그인" /> -->
-      <button type="submit">로그인</button>
+      <button type="submit" id="login">로그인</button>
     </form>
     <div>
       <p>안녕하세요</p>
@@ -75,18 +85,18 @@
 
     <!-- 수평선 -->
     <hr />
-    <p>
-      Lorem ipsum <span>dolor</span> sit amet consectetur adipisicing elit.
-      Iusto, dolorem debitis at consectetur officiis doloribus tempore corporis
-      aspernatur, provident voluptates omnis repellat rerum in nulla atque
-      obcaecati amet, est reiciendis adipisci quo eligendi cupiditate. Vel
-      optio, error repellendus quis ipsum ea voluptatum hic assumenda
-      praesentium, nobis velit nam voluptates eaque pariatur maiores esse vitae
-      sint accusamus ducimus aut harum cumque inventore sunt? Omnis consequatur
-      illo harum. Animi iure harum nisi sint, amet nesciunt. Dignissimos saepe
-      laboriosam tenetur asperiores enim facere excepturi porro ex, doloremque
-      in magni maxime voluptate rem voluptates sunt iusto quibusdam, sapiente
-      eligendi non nostrum? Ducimus, culpa ab?
+    <p style="color: green">
+      Lorem ipsum <span style="color: red">dolor</span> sit amet consectetur
+      adipisicing elit. Iusto, dolorem debitis at consectetur officiis doloribus
+      tempore corporis aspernatur, provident voluptates omnis repellat rerum in
+      nulla atque obcaecati amet, est reiciendis adipisci quo eligendi
+      cupiditate. Vel optio, error repellendus quis ipsum ea voluptatum hic
+      assumenda praesentium, nobis velit nam voluptates eaque pariatur maiores
+      esse vitae sint accusamus ducimus aut harum cumque inventore sunt? Omnis
+      consequatur illo harum. Animi iure harum nisi sint, amet nesciunt.
+      Dignissimos saepe laboriosam tenetur asperiores enim facere excepturi
+      porro ex, doloremque in magni maxime voluptate rem voluptates sunt iusto
+      quibusdam, sapiente eligendi non nostrum? Ducimus, culpa ab?
     </p>
 
     <!-- 리스트 태그 -->
